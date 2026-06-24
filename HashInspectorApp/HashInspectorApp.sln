@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HashInspectorApp", "HashInspectorApp.csproj", "{3868F122-4F44-4621-B567-72717CFA2EC8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HashInspectorAppTests", "..\HashInspectorAppTests\HashInspectorAppTests.csproj", "{56E9273B-3FF9-409E-808A-34F3AE7155B9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3868F122-4F44-4621-B567-72717CFA2EC8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3868F122-4F44-4621-B567-72717CFA2EC8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3868F122-4F44-4621-B567-72717CFA2EC8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3868F122-4F44-4621-B567-72717CFA2EC8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{56E9273B-3FF9-409E-808A-34F3AE7155B9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{56E9273B-3FF9-409E-808A-34F3AE7155B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{56E9273B-3FF9-409E-808A-34F3AE7155B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{56E9273B-3FF9-409E-808A-34F3AE7155B9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C61BA873-E0DD-464F-A188-A29E9C1AEAF7}
+	EndGlobalSection
+EndGlobal
